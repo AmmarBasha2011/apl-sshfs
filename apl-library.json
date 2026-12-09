@@ -1,20 +1,20 @@
 {
-  "name": "sshfs",
-  "package": "sshfs",
-  "version": "1.0.0",
-  "title": "مكتبة sshfs — مكتبة sshfs للغة APL للغة APL",
-  "description": "مكتبة sshfs للغة APL. كلمات عربية للغة APL تلف حزمة sshfs.",
-  "entry": "sshfs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sshfs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sshfs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sshfs"
+ "name": "sshfs",
+ "package": "sshfs",
+ "version": "1.0.0",
+ "title": "مكتبة sshfs للغة APL",
+ "description": "مكتبة sshfs للغة APL. كلمات عربية للغة APL تلف حزمة sshfs.",
+ "entry": "sshfs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sshfs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sshfs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sshfs"
 }
