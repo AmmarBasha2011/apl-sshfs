@@ -3,7 +3,7 @@
  "package": "sshfs",
  "version": "1.0.0",
  "title": "مكتبة sshfs للغة APL",
- "description": "مكتبة sshfs للغة APL. كلمات عربية للغة APL تلف حزمة sshfs.",
+ "description": "نظام ملفات عبر SFTP لواجهة fsspec بأسماء عربية: الاتصال والكتل.",
  "entry": "sshfs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
